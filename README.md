@@ -50,6 +50,14 @@ Dùng 3 tập dữ liệu công khai có sẵn trong scikit-learn (nguồn gốc
 - Wine: 178 mẫu, 13 thuộc tính, 3 lớp
 - Breast Cancer Wisconsin: 569 mẫu, 30 thuộc tính, 2 lớp
 
+## Kết quả
+
+- Iris: độ chính xác trên tập kiểm tra từ 0,933 lên 0,978 sau khi chọn tham số
+- Wine: giữ 0,963 nhưng cây gọn hơn (còn 4 nút lá)
+- Breast Cancer: từ 0,901 lên 0,953, AUC 0,979
+
+Cây để mặc định thì bị quá khớp. So bằng 10-fold thì Logistic Regression cao hơn cây quyết định ở cả 3 tập. Chi tiết xem trong báo cáo.
+
 ## Tiến độ
 
 | Tuần | Thời gian | Công việc | Trạng thái |
@@ -57,4 +65,4 @@ Dùng 3 tập dữ liệu công khai có sẵn trong scikit-learn (nguồn gốc
 | 1 | 12/10 - 25/10 | Tìm tài liệu, cài môi trường, tạo repository | Hoàn thành |
 | 2 | 26/10 - 08/11 | ID3, C4.5, CART, tính tay, chọn dữ liệu | Hoàn thành |
 | 3 | 09/11 - 22/11 | Huấn luyện, vẽ cây, thử tham số | Hoàn thành |
-| 4 | 23/11 - 06/12 | Đánh giá, so sánh, hoàn thiện báo cáo | Đang làm |
+| 4 | 23/11 - 06/12 | Đánh giá, so sánh, hoàn thiện báo cáo | Hoàn thành |
