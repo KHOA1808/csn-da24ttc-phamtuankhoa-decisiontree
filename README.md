@@ -2,7 +2,7 @@
 
 Đồ án cơ sở ngành, Khoa Công nghệ Thông tin, Trường Đại học Trà Vinh.
 
-- Sinh viên: Phạm Tuấn Khoa
+ Sinh viên: Phạm Tuấn Khoa
 - MSSV: 110124095
 - Lớp: DA24TTC
 - Email: khoap1808@gmail.com
