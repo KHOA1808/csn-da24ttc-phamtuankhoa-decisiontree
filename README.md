@@ -2,12 +2,12 @@
 
 Đồ án cơ sở ngành, Khoa Công nghệ Thông tin, Trường Đại học Trà Vinh.
 
-\- Sinh viên: Phạm Tuấn Khoa
-\- MSSV: 110124095
-\- Lớp: DA24TTC
-\- Email: khoap1808@gmail.com
-\- Số điện thoại: 0919099079
-\- Giảng viên hướng dẫn: ThS. Ngô Thanh Huy
+\- Sinh viên: Phạm Tuấn Khoa<br>
+\- MSSV: 110124095<br>
+\- Lớp: DA24TTC<br>
+\- Email: khoap1808@gmail.com<br>
+\- Số điện thoại: 0919099079<br>
+\- Giảng viên hướng dẫn: ThS. Ngô Thanh Huy<br>
 \- Thời gian: 12/10/2026 đến 06/12/2026
 
 ## Giới thiệu
@@ -20,12 +20,12 @@ Python 3, Jupyter Notebook hoặc Google Colab, các thư viện scikit-learn, p
 
 ## Các thư mục
 
-\- `src`: mã nguồn (notebook)
-\- `progress-report`: báo cáo tiến độ từng tuần
-\- `thesis/doc`: quyển báo cáo file Word
-\- `thesis/pdf`: quyển báo cáo file PDF
-\- `thesis/refs`: tài liệu tham khảo
-\- `setup`: hướng dẫn cài đặt
+\- `src`: mã nguồn (notebook)<br>
+\- `progress-report`: báo cáo tiến độ từng tuần<br>
+\- `thesis/doc`: quyển báo cáo file Word<br>
+\- `thesis/pdf`: quyển báo cáo file PDF<br>
+\- `thesis/refs`: tài liệu tham khảo<br>
+\- `setup`: hướng dẫn cài đặt<br>
 
 ## Cách chạy
 
@@ -46,15 +46,15 @@ Notebook demo (chạy trên Colab): [mở demo](https://colab.research.google.co
 
 Dùng 3 tập dữ liệu công khai có sẵn trong scikit-learn (nguồn gốc từ kho UCI), không cần tải về:
 
-\- Iris: 150 mẫu, 4 thuộc tính, 3 lớp
-\- Wine: 178 mẫu, 13 thuộc tính, 3 lớp
-\- Breast Cancer Wisconsin: 569 mẫu, 30 thuộc tính, 2 lớp
+\- Iris: 150 mẫu, 4 thuộc tính, 3 lớp<br>
+\- Wine: 178 mẫu, 13 thuộc tính, 3 lớp<br>
+\- Breast Cancer Wisconsin: 569 mẫu, 30 thuộc tính, 2 lớp<br>
 
 ## Kết quả
 
-\- Iris: độ chính xác trên tập kiểm tra từ 0,933 lên 0,978 sau khi chọn tham số
-\- Wine: giữ 0,963 nhưng cây gọn hơn (còn 4 nút lá)
-\- Breast Cancer: từ 0,901 lên 0,953, AUC 0,979
+\- Iris: độ chính xác trên tập kiểm tra từ 0,933 lên 0,978 sau khi chọn tham số<br>
+\- Wine: giữ 0,963 nhưng cây gọn hơn (còn 4 nút lá)<br>
+\- Breast Cancer: từ 0,901 lên 0,953, AUC 0,979<br>
 
 Cây để mặc định thì bị quá khớp. So bằng 10-fold thì Logistic Regression cao hơn cây quyết định ở cả 3 tập. Chi tiết xem trong báo cáo.
 
