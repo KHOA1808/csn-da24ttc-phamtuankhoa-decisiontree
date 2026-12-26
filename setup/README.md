@@ -7,7 +7,7 @@
 ## Cài đặt trên máy cá nhân
 
 1. Kiểm tra Python: `python --version`
-2. (Khuyến nghị) Tạo môi trường ảo:
+2.  Tạo môi trường ảo:
    ```bash
    python -m venv venv
    # Windows
