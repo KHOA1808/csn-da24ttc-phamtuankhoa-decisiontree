@@ -20,7 +20,7 @@
 \- Độ chính xác kiểm tra cao nhất ở max_depth = 3 trên cả ba tập; sâu hơn chỉ làm tăng độ chính xác huấn luyện.<br>
 \- Cắt tỉa ccp_alpha: cây Breast Cancer giảm từ 19 xuống 5–9 nút lá, độ chính xác kiểm tra tăng từ 0,901 lên 0,918.<br>
 \- Tham số tốt nhất: Iris (gini, max_depth = 3), Wine (gini, max_depth = 3, ccp_alpha = 0,02), Breast Cancer (entropy, max_depth = 3, min_samples_leaf = 10).<br>
-- Các hình và bảng kết quả nằm trong `src/figures` và `src/results`; báo cáo cập nhật: `thesis/doc/BaoCao_DACSN_PhamTuanKhoa_DecisionTree.docx` (đã thêm Chương 3).<br>
+\- Các hình và bảng kết quả nằm trong `src/figures` và `src/results`; báo cáo cập nhật: `thesis/doc/BaoCao_DACSN_PhamTuanKhoa_DecisionTree.docx` (đã thêm Chương 3).<br>
 
 ## 3. Khó khăn, vướng mắc
 \- Tập kiểm tra nhỏ (45 mẫu với Iris) nên mỗi mẫu dự đoán sai làm độ chính xác thay đổi khoảng 0,022; vì vậy cần thêm kiểm tra chéo để kết luận chắc chắn hơn.<br>
