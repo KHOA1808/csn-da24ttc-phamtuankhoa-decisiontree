@@ -1,8 +1,8 @@
 # Hướng dẫn cài đặt môi trường
 
 ## Yêu cầu
-- Python 3.9 trở lên
-- pip
+\- Python 3.9 trở lên<br>
+\- pip<br>
 
 ## Cài đặt trên máy cá nhân
 
