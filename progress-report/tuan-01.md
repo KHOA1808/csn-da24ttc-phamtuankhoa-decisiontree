@@ -1,6 +1,6 @@
 # Báo cáo tiến độ – Tuần 1
 
-- **Sinh viên:** Phạm Tuấn Khoa – MSSV 110124095 – Lớp DA24TTC
+\- **Sinh viên:** Phạm Tuấn Khoa – MSSV 110124095 – Lớp DA24TTC<br>
 - **Đề tài:** Tìm hiểu mô hình Decision Tree (DT) và ứng dụng
 - **GVHD:** ThS. Ngô Thanh Huy
 - **Thời gian:** 12/10/2026 – 25/10/2026
