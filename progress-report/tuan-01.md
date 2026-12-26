@@ -2,8 +2,8 @@
 
 \- **Sinh viên:** Phạm Tuấn Khoa – MSSV 110124095 – Lớp DA24TTC<br>
 \- **Đề tài:** Tìm hiểu mô hình Decision Tree (DT) và ứng dụng<br>
-- **GVHD:** ThS. Ngô Thanh Huy
-- **Thời gian:** 12/10/2026 – 25/10/2026
+\- **GVHD:** ThS. Ngô Thanh Huy<br>
+\- **Thời gian:** 12/10/2026 – 25/10/2026<br>
 
 ## 1. Công việc đã thực hiện
 - Tìm hiểu yêu cầu đề tài, hoàn thành đề cương chi tiết.
